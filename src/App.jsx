@@ -5,7 +5,7 @@ function App(){
   return(
     <div>
       <h1 className="text-danger text-center" >This is App Compound</h1>
-      <H1>To then changes in netlify</H1>
+      <h1>To then changes in netlify</h1>
       <Home/>
 
     </div>
