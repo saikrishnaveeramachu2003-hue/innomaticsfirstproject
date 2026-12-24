@@ -1,0 +1,75 @@
+import { useEffect, useState } from "react"
+import axios from "axios";
+import Footer from "./Footer";
+
+
+function ViewProducts() {
+ const[products,setproducts]=useState([]);
+ useEffect(()=>{
+    axios.get("http://localhost:3564/allrecords")
+    .then((response)=>{
+         console.log(response.data);
+        setproducts(response.data.content)
+    })
+    .catch((error)=>{
+        console.error("Error fetching products:", error);
+        alert("Error fetching products. Please try again later.");
+    })
+       
+
+ },[])
+return(
+    <>
+        <div className="container">
+                    <h1 className="text-center text-primary fw-bold ">
+        Employee Management System
+    </h1>
+            <table className="table table-bordered  table-striped table-hover mt-5">
+           
+                <thead className="table table-dark">
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Password</th>
+                        <th>Image</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {products.map((product)=>(
+                        <tr key={product.id}>
+                            <td>{product.id}</td>
+                            <td>{product.name}</td>
+                            <td>{product.email}</td>
+                            <td>{product.password}</td>
+                            <td>
+                                
+                                
+                               <img src= {product.image}
+                                width="80"
+                                height="80"
+                                alt={product.name}
+                                className="rounded-circle"
+                                 style={{ objectFit: "cover" }}
+                                
+                                />
+                                </td>
+                        </tr>))}
+                </tbody>
+
+            </table>
+           
+
+
+
+
+
+        </div>
+        <div className="mt-3">
+         <Footer/>
+
+</div>
+        </>
+    )
+}
+export default ViewProducts;
