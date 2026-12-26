@@ -20,7 +20,7 @@ import lombok.AllArgsConstructor;
 import org.springframework.data.domain.Pageable;
 import org.springframework.data.domain.Sort;
 
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = "https://innomaticsfirstproject.onrender.com")
 @RestController
 @AllArgsConstructor
 public class EmployeeController {
