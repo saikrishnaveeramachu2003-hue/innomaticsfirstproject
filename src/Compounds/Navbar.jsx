@@ -50,6 +50,12 @@ function Navbar() {
                                 Contact
                             </Link>
                         </li>
+                         <li className="nav-item">
+                            <Link className="nav-link fw-semibold text-white"
+                                  to="/contact">
+                                View Patients
+                            </Link>
+                        </li>
 
                         <li className="nav-item">
                             <Link className="btn btn-warning fw-bold px-3"

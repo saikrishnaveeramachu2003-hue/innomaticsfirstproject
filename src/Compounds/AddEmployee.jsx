@@ -1,4 +1,3 @@
-import { useEffect } from "react"
 import { useState } from "react"
 import axios from "axios";
 import {Link, useNavigate} from "react-router-dom"
@@ -22,7 +21,7 @@ function handleChange(emp){
 }
 function handleSubmit(e){
       e.preventDefault();
-      axios.post("http://localhost:3564/createemp",employee)
+      axios.post("https://citycarehosipitalbackend.onrender.com/createemp",employee)
       .then((response)=>{
         alert("employee Add Successfully")
         navigate("/Viewpatient")

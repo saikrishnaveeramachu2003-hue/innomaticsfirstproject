@@ -6,7 +6,7 @@ import Footer from "./Footer";
 function ViewProducts() {
  const[products,setproducts]=useState([]);
  useEffect(()=>{
-    axios.get("http://localhost:3564/allrecords")
+    axios.get("https://citycarehosipitalbackend.onrender.com/allrecords")
     .then((response)=>{
          console.log(response.data);
         setproducts(response.data.content)
