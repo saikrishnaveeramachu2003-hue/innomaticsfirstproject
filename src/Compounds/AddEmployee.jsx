@@ -47,6 +47,7 @@ return(
             <div className="card mb-5 border border-primary shadow-lg rounded-3 ">
                 <h2 className="text-center text-white mb-5 bg-primary py-3 rounded ">  <i className="bi bi-person-plus-fill me-2"></i>Employee Register </h2>
             <form onSubmit={handleSubmit}>
+                <div className="ms-5">
                 <label className="form-label ">Employee Id</label>
                 <input
                  type="text"
@@ -55,6 +56,7 @@ return(
                  value={employee.id}
                  onChange={handleChange}
                  className="form-control mb-4"/>
+                
                  <label className="form-label">Employee Name</label>
                 <input
                  type="text"
@@ -87,6 +89,7 @@ return(
                  value={employee.image}
                  onChange={handleChange}
                  className="form-control mb-4"/>
+                  </div>
                  <div className="d-flex justify-content-center gap-3 mt-4">
 
     <button type="submit" className="btn btn-primary btn-lg px-4 rounded-pill shadow">
