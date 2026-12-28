@@ -22,7 +22,7 @@ function ViewProducts() {
     if (window.confirm("Are you sure you want to delete this record?")) {
         try {
             await axios.delete(
-                `https://citycarehosipitalbackend.onrender.com/delete/${id}`
+                `https://citycarehosipitalbackend.onrender.com/${id}`
             );
 
             alert("Patient deleted successfully");
