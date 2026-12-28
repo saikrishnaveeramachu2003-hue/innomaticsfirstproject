@@ -33,6 +33,7 @@ return(
                         <th>Email</th>
                         <th>Password</th>
                         <th>Image</th>
+                        <th>Action</th>
                     </tr>
                 </thead>
                 <tbody>
