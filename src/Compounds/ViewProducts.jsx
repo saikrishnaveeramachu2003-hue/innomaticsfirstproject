@@ -18,6 +18,26 @@ function ViewProducts() {
        
 
  },[])
+ const deletepaitent = async (id) => {
+    if (window.confirm("Are you sure you want to delete this record?")) {
+        try {
+            await axios.delete(
+                `https://citycarehosipitalbackend.onrender.com/delete/${id}`
+            );
+
+            alert("Patient deleted successfully");
+
+            getPatients(); // Refresh patient records
+
+        } catch (error) {
+            console.log(error);
+            alert("Delete failed");
+        }
+    }
+};
+
+
+
 return(
     <>
         <div className="container">
@@ -58,7 +78,9 @@ return(
                                 <td>
                                     <i class="bi bi-pencil-square text-warning fs-4"></i>
 
-                                    <span><i class="bi bi-trash3 text-danger fs-4 ms-2"></i></span>
+                                    <span onClick={()=> deletepaitent(product.id)}
+                                      style={{cursor:"pointer"}}>
+                                        <i class="bi bi-trash3 text-danger fs-4 ms-2"></i></span>
                                     
                                 </td>
                         </tr>))}
