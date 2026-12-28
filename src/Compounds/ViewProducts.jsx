@@ -1,9 +1,12 @@
 import { useEffect, useState } from "react"
 import axios from "axios";
 import Footer from "./Footer";
+import { useNavigate } from "react-router-dom";
 
 
 function ViewProducts() {
+    const navigate=useNavigate();
+
  const[products,setproducts]=useState([]);
  useEffect(()=>{
     axios.get("https://citycarehosipitalbackend.onrender.com/allrecords")
@@ -26,8 +29,9 @@ function ViewProducts() {
             );
 
             alert("Patient deleted successfully");
+            navigate("/Viewpatient")
 
-            getPatients(); // Refresh patient records
+            // Refresh patient records
 
         } catch (error) {
             console.log(error);
