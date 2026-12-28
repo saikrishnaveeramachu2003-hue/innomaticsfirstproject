@@ -60,7 +60,7 @@ function Navbar() {
                         <li className="nav-item">
                             <Link className="btn btn-warning fw-bold px-3"
                                   to="/AddEmployee">
-                                Book Appointment
+                                 Appointment
                             </Link>
                         </li>
 
