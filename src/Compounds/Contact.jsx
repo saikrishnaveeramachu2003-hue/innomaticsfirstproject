@@ -6,7 +6,7 @@ function Contact(){
         <>
         <div>
         <h2>This is Contact Compound</h2>
-        <Link to="/" classname="btn btn-danger" >
+        <Link to="/" className="btn btn-danger">
            Back
         </Link>
        

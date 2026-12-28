@@ -54,6 +54,12 @@ return(
                                 
                                 />
                                 </td>
+                                <td>
+                                    <i class="bi bi-pencil-square text-warning fs-4"></i>
+
+                                    <span><i class="bi bi-trash3 text-danger fs-4 ms-2"></i></span>
+                                    
+                                </td>
                         </tr>))}
                 </tbody>
 
